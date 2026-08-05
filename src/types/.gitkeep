@@ -1,0 +1,3 @@
+# Tipos TypeScript — Pendiente de Swagger
+# Se implementarán cuando se reciba la documentación del backend NestJS.
+# Los tipos se generarán a partir de los DTOs de respuesta de cada endpoint.

@@ -1,0 +1,3 @@
+# Servicios de la API — Pendiente de Swagger
+# Se implementarán cuando se reciba la documentación del backend NestJS.
+# Cada servicio exportará funciones que consumen los endpoints definidos en src/api/endpoints.ts

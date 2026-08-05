@@ -1,0 +1,280 @@
+@import "tailwindcss";
+
+/* ============================================================
+   DESIGN SYSTEM — NEURAL ARCHITECT PORTFOLIO
+   Fuente de verdad: design/DESIGN.md + design/code.html
+   ============================================================ */
+
+@theme {
+  /* --- Fuentes --- */
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-space-grotesk: "Space Grotesk", sans-serif;
+  --font-jetbrains: "JetBrains Mono", monospace;
+  --font-inter: "Inter", sans-serif;
+
+  /* --- Colores base del sistema --- */
+  --color-background:               #050505;
+  --color-surface:                  #12131a;
+  --color-surface-dim:              #12131a;
+  --color-surface-bright:           #383940;
+  --color-surface-container-lowest: #0c0e14;
+  --color-surface-container-low:    #1a1b22;
+  --color-surface-container:        #1e1f26;
+  --color-surface-container-high:   #282a31;
+  --color-surface-container-highest:#33343c;
+  --color-surface-variant:          #33343c;
+
+  /* --- Colores primarios (Electric Cyan) --- */
+  --color-primary:                  #e1fdff;
+  --color-on-primary:               #00363a;
+  --color-primary-container:        #00f2ff;
+  --color-on-primary-container:     #006a71;
+  --color-primary-fixed:            #74f5ff;
+  --color-primary-fixed-dim:        #00dbe7;
+  --color-on-primary-fixed:         #002022;
+  --color-on-primary-fixed-variant: #004f54;
+  --color-inverse-primary:          #00696f;
+  --color-surface-tint:             #00dbe7;
+
+  /* --- Colores secundarios (Neon Purple) --- */
+  --color-secondary:                #ebb2ff;
+  --color-on-secondary:             #520072;
+  --color-secondary-container:      #b600f8;
+  --color-on-secondary-container:   #fff6fc;
+  --color-secondary-fixed:          #f8d8ff;
+  --color-secondary-fixed-dim:      #ebb2ff;
+  --color-on-secondary-fixed:       #320047;
+  --color-on-secondary-fixed-variant:#74009f;
+
+  /* --- Colores de superficie de texto --- */
+  --color-on-surface:               #e2e1eb;
+  --color-on-surface-variant:       #b9cacb;
+  --color-inverse-surface:          #e2e1eb;
+  --color-inverse-on-surface:       #2f3037;
+  --color-on-background:            #e2e1eb;
+
+  /* --- Colores terciarios y neutros --- */
+  --color-tertiary:                 #faf6f6;
+  --color-on-tertiary:              #313030;
+  --color-tertiary-container:       #dddad9;
+  --color-on-tertiary-container:    #615f5f;
+  --color-tertiary-fixed:           #e5e2e1;
+  --color-tertiary-fixed-dim:       #c9c6c5;
+  --color-on-tertiary-fixed:        #1c1b1b;
+  --color-on-tertiary-fixed-variant:#474646;
+
+  /* --- Colores de borde --- */
+  --color-outline:                  #849495;
+  --color-outline-variant:          #3a494b;
+
+  /* --- Error --- */
+  --color-error:                    #ffb4ab;
+  --color-on-error:                 #690005;
+  --color-error-container:          #93000a;
+  --color-on-error-container:       #ffdad6;
+
+  /* --- Neon accent shortcuts --- */
+  --color-neon-blue:   #00dbe7;
+  --color-neon-purple: #bc13fe;
+
+  /* --- Espaciado de diseño --- */
+  --spacing-gutter:        24px;
+  --spacing-margin-mobile: 16px;
+  --spacing-section-gap:   120px;
+
+  /* --- Keyframes --- */
+  --animate-glitch:      glitch 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both infinite;
+  --animate-pulse-glow:  pulse-glow 3s ease-in-out infinite;
+  --animate-spin-slow:   spin 20s linear infinite;
+  --animate-spin-reverse:spin 15s linear infinite reverse;
+  --animate-blink:       blink 1s step-end infinite;
+  --animate-float:       float 6s ease-in-out infinite;
+
+  @keyframes glitch {
+    0%   { transform: translate(0); }
+    20%  { transform: translate(-2px, 2px); }
+    40%  { transform: translate(-2px, -2px); }
+    60%  { transform: translate(2px, 2px); }
+    80%  { transform: translate(2px, -2px); }
+    100% { transform: translate(0); }
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 5px var(--color-neon-blue), 0 0 10px var(--color-neon-blue); }
+    50%       { box-shadow: 0 0 20px var(--color-neon-blue), 0 0 40px var(--color-neon-blue); }
+  }
+
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0; }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50%       { transform: translateY(-10px); }
+  }
+
+  @keyframes scanline-move {
+    0%   { transform: translateY(-100%); }
+    100% { transform: translateY(100vh); }
+  }
+}
+
+/* ============================================================
+   BASE STYLES
+   ============================================================ */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+    font-family: var(--font-inter);
+    overflow-x: hidden;
+    width: 100%;
+    line-height: 1.6;
+  }
+
+  /* Selecci�n de texto */
+  ::selection {
+    background-color: var(--color-primary-container);
+    color: var(--color-on-primary-container);
+  }
+
+  /* Scrollbar custom */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-surface-container-lowest);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-neon-blue);
+    border-radius: 10px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-primary-fixed);
+  }
+
+  /* Focus visible accesible */
+  :focus-visible {
+    outline: 2px solid var(--color-neon-blue);
+    outline-offset: 2px;
+  }
+
+  /* Smooth scroll en links de ancla */
+  a[href^="#"] {
+    scroll-behavior: smooth;
+  }
+}
+
+/* ============================================================
+   UTILIDADES CUSTOM (complementan Tailwind)
+   ============================================================ */
+@layer utilities {
+  /* Fondo de circuitería (patrón de puntos) */
+  .circuit-bg {
+    background-image: radial-gradient(
+      circle at 2px 2px,
+      rgba(0, 219, 231, 0.06) 1px,
+      transparent 0
+    );
+    background-size: 40px 40px;
+  }
+
+  /* Glassmorphism estándar del sistema */
+  .glass {
+    background: rgba(30, 31, 38, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(58, 73, 75, 0.3);
+  }
+
+  /* Glow de borde neon cyan */
+  .glow-cyan {
+    box-shadow:
+      0 0 5px rgba(0, 219, 231, 0.5),
+      0 0 20px rgba(0, 219, 231, 0.2);
+  }
+
+  /* Glow de borde neon purple */
+  .glow-purple {
+    box-shadow:
+      0 0 5px rgba(188, 19, 254, 0.5),
+      0 0 20px rgba(188, 19, 254, 0.2);
+  }
+
+  /* Borde gradiente cyan→purple */
+  .border-gradient-neon {
+    border: 1px solid transparent;
+    background-clip: padding-box;
+    position: relative;
+  }
+  .border-gradient-neon::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(
+      135deg,
+      var(--color-neon-blue),
+      var(--color-neon-purple)
+    );
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  /* Texto gradiente neon */
+  .text-gradient-neon {
+    background: linear-gradient(
+      135deg,
+      var(--color-primary-container) 0%,
+      var(--color-secondary) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Efecto perspectiva 3D para tilt cards */
+  .perspective-card {
+    transform-style: preserve-3d;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  /* Scanlines overlay */
+  .scanlines-overlay {
+    background-image:
+      linear-gradient(
+        rgba(18, 16, 16, 0) 50%,
+        rgba(0, 0, 0, 0.25) 50%
+      ),
+      linear-gradient(
+        90deg,
+        rgba(255, 0, 0, 0.04),
+        rgba(0, 255, 0, 0.01),
+        rgba(0, 0, 255, 0.04)
+      );
+    background-size: 100% 4px, 3px 100%;
+  }
+}
