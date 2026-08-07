@@ -10,12 +10,12 @@ import axios from 'axios'
  * Si no está definida, apunta a localhost:3000 para desarrollo.
  */
 const apiClient = axios.create({
-  baseURL: import.meta.env.VITE_API_URL ?? 'http://localhost:3000/api',
+  baseURL: import.meta.env.VITE_API_URL ?? 'https://backend-portafolio-brandy.onrender.com/api',
   headers: {
     'Content-Type': 'application/json',
     Accept: 'application/json',
   },
-  timeout: 10_000, // 10 segundos
+  timeout: 60_000, // 60 segundos
 })
 
 // ── Interceptor de respuesta: manejo global de errores
