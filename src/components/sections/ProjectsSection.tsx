@@ -127,7 +127,7 @@ export const ProjectsSection: React.FC = () => {
     <section id="proyectos" className="py-20 px-4 md:px-6 max-w-[1280px] mx-auto relative z-10">
       {/* Header con Titulo y Status Pulsante */}
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-        <SectionTitle title="PROJECT_DEPLOYMENTS" subtitle="SYS.PORTFOLIO_NODES" />
+        <SectionTitle title="PROYECTOS-DESARROLLADOS" subtitle="SYS.PORTFOLIO_NODES" />
 
         <div className="flex items-center gap-2 font-mono text-xs text-[#00f2ff] bg-[#12131a] px-3 py-1.5 border border-[#3a494b]/40 backdrop-blur-md self-start md:self-auto mb-12 lg:mb-0">
           {isUsingApi ? (

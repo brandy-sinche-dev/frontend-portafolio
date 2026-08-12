@@ -13,7 +13,7 @@ export const Footer: React.FC = () => {
           </div>
           <div>
             <span className="font-bold text-[#e1fdff] font-['Orbitron'] tracking-wider block">
-              NEURAL_ARCHITECT
+              BRANDY_SINCHE.DEV
             </span>
             <span className="text-[10px] text-[#00f2ff]">v2.026.08 — SYS_STABLE</span>
           </div>
@@ -22,7 +22,7 @@ export const Footer: React.FC = () => {
         {/* Enlaces Sociales */}
         <div className="flex items-center gap-4">
           <a
-            href="https://github.com"
+            href="https://github.com/brandy-sinche-dev"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Perfil de GitHub"
@@ -31,7 +31,7 @@ export const Footer: React.FC = () => {
             <FaGithub className="w-4 h-4" />
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://linkedin.com/in/brandy-sinche-castellanos-690a5a25b/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Perfil de LinkedIn"
@@ -40,7 +40,7 @@ export const Footer: React.FC = () => {
             <FaLinkedin className="w-4 h-4" />
           </a>
           <a
-            href="mailto:contacto@ejemplo.com"
+            href="mailto:[brandy.sinche.dev@gamil.com]"
             aria-label="Enviar correo electrónico"
             className="p-2 bg-[#12131a] border border-[#3a494b]/50 text-[#b9cacb] hover:text-[#00f2ff] hover:border-[#00f2ff]/60 transition-all focus:outline-none focus:ring-2 focus:ring-[#00f2ff]"
           >

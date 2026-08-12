@@ -28,7 +28,7 @@ export const usePortfolioData = () => {
         setTechnologies(techData)
         setCertificates(certData)
         setEducations(eduData)
-      } catch (err: any) {
+      } catch (err: unknown) {
         console.error('Error al conectar con la API:', err)
         setError('CRITICAL_ERR: API_OFFLINE_OR_CORS_BLOCKED')
       } finally {

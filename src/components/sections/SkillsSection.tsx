@@ -108,11 +108,10 @@ const SkillCategoryCard: React.FC<{ category: SkillCategory }> = ({ category }) 
 
               <div className="w-full h-1 bg-[#1e1f26] overflow-hidden">
                 <div
-                  className={`h-full transition-all duration-700 ${
-                    isCyan
+                  className={`h-full transition-all duration-700 ${isCyan
                       ? 'bg-gradient-to-r from-[#00f2ff] to-[#74f5ff]'
                       : 'bg-gradient-to-r from-[#b600f8] to-[#ebb2ff]'
-                  }`}
+                    }`}
                   style={{ width: `${skill.level}%` }}
                 />
               </div>
@@ -201,7 +200,7 @@ export const SkillsSection: React.FC = () => {
   return (
     <section id="skills" className="py-20 px-4 md:px-6 max-w-[1280px] mx-auto relative z-10">
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-        <SectionTitle title="SKILL_MATRIX" subtitle="SYSTEM.CAPABILITIES" />
+        <SectionTitle title="HABILIDADES-TECNICAS" subtitle="SYSTEM.CAPABILITIES" />
 
         <div className="flex items-center gap-2 font-mono text-xs text-[#00f2ff] bg-[#12131a] px-3 py-1.5 border border-[#3a494b]/40 backdrop-blur-md self-start md:self-auto">
           {isUsingApi ? (

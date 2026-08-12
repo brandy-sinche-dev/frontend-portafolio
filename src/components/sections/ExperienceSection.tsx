@@ -144,7 +144,7 @@ export const ExperienceSection: React.FC = () => {
     <section id="experiencia" className="py-20 px-4 md:px-6 max-w-[1280px] mx-auto relative z-10">
       {/* Header con Titulo y Estado REST */}
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-        <SectionTitle title="EXPERIENCE_TIMELINE" subtitle="SYS.CAREER_LOGS" />
+        <SectionTitle title="EXPERIENCIA-PROFESIONAL" subtitle="SYS.CAREER_LOGS" />
 
         <div className="flex items-center gap-2 font-mono text-xs text-[#00f2ff] bg-[#12131a] px-3 py-1.5 border border-[#3a494b]/40 backdrop-blur-md self-start md:self-auto">
           {isUsingApi ? (
@@ -186,9 +186,8 @@ export const ExperienceSection: React.FC = () => {
               <motion.div
                 key={item.id}
                 variants={itemVariants}
-                className={`relative flex flex-col lg:flex-row items-start lg:items-center ${
-                  isEven ? 'lg:flex-row-reverse' : ''
-                }`}
+                className={`relative flex flex-col lg:flex-row items-start lg:items-center ${isEven ? 'lg:flex-row-reverse' : ''
+                  }`}
               >
                 {/* Nodo Central con Icono */}
                 <div className="absolute left-4 lg:left-1/2 -translate-x-1/2 z-20 flex items-center justify-center w-9 h-9 bg-[#12131a] border-2 border-[#00f2ff] rounded-none shadow-[0_0_15px_rgba(0,219,231,0.4)]">

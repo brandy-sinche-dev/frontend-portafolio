@@ -4,7 +4,6 @@ import { MainLayout } from './components/layout/MainLayout'
 import { HeroSection } from './components/sections/HeroSection'
 import { SectionSkeleton } from './components/ui/SectionSkeleton'
 import { SectionErrorBoundary } from './components/ui/SectionErrorBoundary'
-import { Footer } from './components/layout/Footer'
 
 // Carga diferida de secciones
 const AboutSection = lazy(() => import('./components/sections/AboutSection').then(m => ({ default: m.AboutSection })))
@@ -56,8 +55,6 @@ function App() {
           <ContactSection />
         </SectionErrorBoundary>
       </Suspense>
-
-      <Footer />
     </MainLayout>
   )
 }

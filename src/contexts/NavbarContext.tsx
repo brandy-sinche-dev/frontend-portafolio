@@ -21,6 +21,7 @@ export const NavbarProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   )
 }
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const useNavbar = () => {
   const context = useContext(NavbarContext)
   if (!context) throw new Error('useNavbar must be used within NavbarProvider')

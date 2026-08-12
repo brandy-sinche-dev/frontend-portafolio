@@ -90,7 +90,7 @@ export const AboutSection: React.FC = () => {
   return (
     <section id="sobre-mi" className="py-20 px-4 md:px-6 max-w-[1280px] mx-auto relative z-10">
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
-        <SectionTitle title="ABOUT_ENTITY" subtitle="SYS.BIO_DATA" />
+        <SectionTitle title="Sobre_mi" subtitle="SYS.BIO_DATA" />
 
         {/* Indicador de Estado REST */}
         <div className="flex items-center gap-2 font-mono text-xs text-[#00f2ff] bg-[#12131a] px-3 py-1.5 border border-[#3a494b]/40 backdrop-blur-md self-start md:self-auto">
@@ -177,24 +177,24 @@ export const AboutSection: React.FC = () => {
             {/* Grid de Metadatos Técnicos */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 font-mono text-xs border-t border-[#3a494b]/30 pt-6 mb-6">
               <div className="space-y-1">
-                <span className="text-[#00f2ff] text-[10px] uppercase block">// FULL_NAME</span>
+                <span className="text-[#00f2ff] text-[10px] uppercase block">// NOMBRE_COMPLETO</span>
                 <span className="text-[#e1fdff] font-semibold">{aboutData.name}</span>
               </div>
 
               <div className="space-y-1">
-                <span className="text-[#00f2ff] text-[10px] uppercase block">// CURRENT_STATUS</span>
+                <span className="text-[#00f2ff] text-[10px] uppercase block">// ESTADO_ACTUAL</span>
                 <span className="text-emerald-400 font-semibold">{aboutData.status}</span>
               </div>
 
               <div className="space-y-1">
-                <span className="text-[#00f2ff] text-[10px] uppercase block">// PRIMARY_LOCATION</span>
+                <span className="text-[#00f2ff] text-[10px] uppercase block">// UBICACION_PRINCIPAL</span>
                 <span className="text-[#e1fdff] flex items-center gap-1">
                   <MapPin className="w-3 h-3 text-[#00f2ff]" /> {aboutData.location}
                 </span>
               </div>
 
               <div className="space-y-1">
-                <span className="text-[#00f2ff] text-[10px] uppercase block">// CONTACT_EMAIL</span>
+                <span className="text-[#00f2ff] text-[10px] uppercase block">// CORREO_CONTACTO</span>
                 <a
                   href={`mailto:${aboutData.email}`}
                   className="text-[#e1fdff] hover:text-[#00f2ff] transition-colors flex items-center gap-1 underline underline-offset-4 decoration-[#00f2ff]/40"

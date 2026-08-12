@@ -119,14 +119,14 @@ export const HeroSection: React.FC = () => {
             <div className="border-r border-[#3a494b]/30 pr-2">
               <span className="block font-mono text-[9px] text-[#b9cacb]">LEVEL</span>
               <span className="text-sm sm:text-base text-[#e1fdff] font-bold font-['Orbitron']">
-                9TH_CYCLE_DEV
+                10TH_CYCLE_DEV
               </span>
             </div>
 
             <div>
               <span className="block font-mono text-[9px] text-[#b9cacb]">LOCATION</span>
               <span className="text-sm sm:text-base text-[#e1fdff] font-bold font-['Orbitron']">
-                {FALLBACK_HERO_DATA.location}
+                Lima,Peru
               </span>
             </div>
 
@@ -134,6 +134,7 @@ export const HeroSection: React.FC = () => {
               <span className="block font-mono text-[9px] text-[#b9cacb] mb-1.5">CORE_STACK</span>
               <div className="flex flex-wrap gap-1.5">
                 <TechTag label="SPRING_BOOT" variant="purple" />
+                <TechTag label="NestJs" variant="purple" />
                 <TechTag label="REACT" variant="cyan" />
                 <TechTag label="AWS" variant="purple" />
               </div>
